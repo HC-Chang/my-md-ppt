@@ -8,6 +8,7 @@ Create presentations from Markdown content, style HTML and PDF with separate CSS
 my-md-ppt/
 ├── SKILL.md
 ├── README.md
+├── LICENSE
 ├── themes/product-playful.css
 ├── templates/product-presentation.md
 ├── examples/product-introduction.md
@@ -21,6 +22,10 @@ my-md-ppt/
 ├── package.json
 └── package-lock.json
 ```
+
+**Version:** 0.1.0
+
+**License:** [Apache-2.0](./LICENSE)
 
 ## Templates
 
