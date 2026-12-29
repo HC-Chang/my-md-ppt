@@ -1,6 +1,6 @@
-# my-md-ppt · Product Playful
+# my-md-ppt
 
-A product-focused Markdown presentation skill for lively, friendly, and editable product decks.
+Create presentations from Markdown content, style HTML and PDF with separate CSS themes, and render PPTX as editable native PowerPoint objects. The workflow separates slide content from visual styling, so decks are not limited to one visual style. Use a template and its theme as a starting point, or provide a custom Marp CSS theme for HTML/PDF output.
 
 ## Included files
 
@@ -22,15 +22,17 @@ my-md-ppt/
 └── package-lock.json
 ```
 
-This export intentionally contains only the `product-playful` template and theme.
+## Templates
 
-## Design
+### `product-presentation`
+
+Use this template for lively product introductions and updates. Its matching CSS theme uses:
 
 - Warm cream background with purple, coral, yellow, and mint accents.
 - Rounded cards, bold labels, large numbers, and clear product storytelling.
 - Fixed 16:9 geometry for consistency.
 - No gradients or blobs.
-- PPTX shapes and text remain editable.
+- Editable PowerPoint shapes and text.
 
 ## Install
 
@@ -41,7 +43,7 @@ npm install -g @marp-team/marp-cli
 
 Chrome, Chromium, or Edge is required for PDF output. PPTX is generated natively through `pptxgenjs`.
 
-## Use the template
+## Use a template
 
 ```bash
 cp templates/product-presentation.md product.md
@@ -53,7 +55,7 @@ Or start with the complete example:
 cp examples/product-introduction.md product.md
 ```
 
-Replace the placeholder text with facts from the supplied product material. Missing facts should remain marked as `[待補：...]`.
+Replace the placeholder text with facts from the supplied material. Missing facts should remain marked as `[待補：...]`.
 
 ## Validate and build
 
@@ -64,6 +66,8 @@ node scripts/build-presentation.mjs product.md \
   --format html,pptx,pdf \
   --out-dir dist
 ```
+
+To render HTML or PDF with a custom Marp CSS theme, pass its file with `--theme-set` and its theme name with `--theme`.
 
 The build automatically:
 
